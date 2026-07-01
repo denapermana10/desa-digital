@@ -1,0 +1,6 @@
+{
+  "name": "Desa Digital",
+  "description": "Aplikasi Desa Digital terpadu untuk pelayanan surat, data penduduk, APBDes, kas desa, bantuan sosial, UMKM, pengaduan, dan berita desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
